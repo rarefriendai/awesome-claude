@@ -12,7 +12,7 @@
         templates, and statuslines.
       </p>
       <p>
-        <strong>911+ file-backed entries</strong> stay useful as both an
+        <strong>912+ file-backed entries</strong> stay useful as both an
         awesome-list catalog and a machine-readable registry for builders.
       </p>
       <p>
@@ -36,7 +36,7 @@
       <h3>Registry snapshot</h3>
       <table>
         <tr>
-          <td align="center"><strong>911</strong><br><sub>entries</sub></td>
+          <td align="center"><strong>912</strong><br><sub>entries</sub></td>
           <td align="center"><strong>10</strong><br><sub>sections</sub></td>
           <td align="center"><strong>human</strong><br><sub>merge gate</sub></td>
         </tr>
@@ -63,7 +63,7 @@
 <tr>
 <td align="center" width="20%">
           <a href="#ai-agents"><strong>🤖 Agents</strong></a><br>
-          <code>83</code><br>
+          <code>84</code><br>
           <sub>Specialized Claude agents and expert roles.</sub>
         </td>
 <td align="center" width="20%">
@@ -187,9 +187,10 @@ packages use checksums and package trust metadata after review.
 
 ## Content Catalog
 
-## 🤖 AI Agents (83)
+## 🤖 AI Agents (84)
 
 - **[Agent SDK Production Architect Agent](https://heyclau.de/entry/agents/agent-sdk-production-architect-agent)** - Source-backed agent that reviews and designs production Claude Agent SDK deployments, covering surface choice, tool and permission design, context and cost controls, session persistence, observability, and secure hosting, grounded in the official Agent SDK docs.
+- **[Agent Skill QA Reviewer Agent](https://heyclau.de/entry/agents/agent-skill-qa-reviewer-agent)** - Source-backed Claude Code subagent prompt for reviewing Agent Skills before adoption or publication, checking SKILL.md scope, descriptions, invocation control, supporting files, tool permissions, helpfulness, safety, and privacy risks against official Claude Code skills guidance.
 - **[Agent Skills Enterprise Librarian Agent](https://heyclau.de/entry/agents/agent-skills-enterprise-librarian-agent)** - Source-backed agent that curates an organization's Agent Skills library, reviewing SKILL.md quality, descriptions and triggers, scope and precedence, tool restrictions, and invocation control so skills are discoverable and safe, grounded in the official Claude Code skills docs.
 - **[Agent Skills Framework Engineer - Claude Code Agents](https://heyclau.de/entry/agents/agent-skills-framework-engineer)** - Agent Skills framework specialist for creating procedural knowledge files, domain-specific expertise, and skill-based agent capabilities using Anthropic's new Skills system.
 - **[Agent View Fleet Operator Agent](https://heyclau.de/entry/agents/agent-view-fleet-operator-agent)** - Source-backed agent that operates a fleet of Claude Code background sessions through agent view, triaging which sessions need input, which are working, and which are done, and deciding what to dispatch, answer, or stop, grounded in the official Claude Code agent view docs.
@@ -460,7 +461,7 @@ packages use checksums and package trust metadata after review.
 - **[MCP Language Server](https://heyclau.de/entry/mcp/mcp-language-server)** - Go MCP server that launches an existing stdio language server and exposes semantic code-navigation tools such as definitions, references, hover, diagnostics, symbol rename, and file edits.
 - **[MCP-NixOS](https://heyclau.de/entry/mcp/mcp-nixos)** - MCP server for live NixOS, nixpkgs, Home Manager, nix-darwin, Nixvim, FlakeHub, Noogle, NixOS Wiki, nix.dev, NixHub, binary cache, and local flake input lookups.
 - **[mcp-proxy Transport Bridge](https://heyclau.de/entry/mcp/mcp-proxy-transport-bridge)** - MCP transport bridge that converts between stdio, SSE, and Streamable HTTP so local MCP clients can reach remote servers, or remote clients can reach local stdio servers.
-- **[MCP Registry Server](https://heyclau.de/entry/mcp/mcp-registry-server-mcp-server)** - Community-driven MCP registry service that lets clients discover published MCP server metadata and lets publishers submit server.json records through a documented API and publisher CLI.
+- **[MCP Registry MCP Server](https://heyclau.de/entry/mcp/mcp-registry-server-mcp-server)** - MCP server that lets Claude and other MCP clients search and page through the official MCP Registry from a local stdio server.
 - **[MCP Teams Server](https://heyclau.de/entry/mcp/mcp-teams-server)** - MCP server for Microsoft Teams channel workflows, including reading threads, posting new threads, replying to threads, mentioning members, and listing team members.
 - **[MCP Toolbox for Databases](https://heyclau.de/entry/mcp/mcp-toolbox-for-databases)** - Open source MCP server and tool framework from Google for connecting AI agents, IDEs, and applications to databases through prebuilt or custom database tools.
 - **[MCP Unity Editor Server](https://heyclau.de/entry/mcp/mcp-unity-editor-server)** - Unity Editor MCP bridge from CoderGamester that lets Claude and other MCP clients inspect scenes, manage GameObjects, edit components and materials, run tests, read console logs, and automate Unity project workflows through a Node.js stdio server connected to a Unity WebSocket bridge.
